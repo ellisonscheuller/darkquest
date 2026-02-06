@@ -24,3 +24,19 @@ plots/*.pdf
 
 # OS junk
 .DS_Store
+# ROOT + big binaries
+*.root
+*.root.*
+*.png
+*.pdf
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.npy
+*.npz
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
