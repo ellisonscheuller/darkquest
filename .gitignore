@@ -40,3 +40,19 @@ plots/*.pdf
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# don't commit external / large folders
+DarkQuest/
+code_to_push/
+
+# ROOT + big binaries
+*.root
+*.ROOT
+*.root.*
+*.pt
+*.pth
+*.h5
+*.hdf5
+
+# notebooks checkpoints
+.ipynb_checkpoints/
