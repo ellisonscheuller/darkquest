@@ -1,0 +1,26 @@
+# ROOT data
+*.root
+*.ROOT
+
+# large data
+*.pt
+*.h5
+*.npy
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs
+logs/
+*.log
+
+# plots/images if large
+plots/*.png
+plots/*.pdf
+
+# OS junk
+.DS_Store
